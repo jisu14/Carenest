@@ -1,4 +1,4 @@
-import { HeartPulse } from "lucide-react"
+import Image from "next/image"
 
 export function SiteFooter() {
   return (
@@ -6,13 +6,14 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
-            <a href="#top" className="flex items-center gap-3">
-              <span className="flex size-10 items-center justify-center rounded-xl bg-blue-600 text-white shadow-sm">
-                <HeartPulse className="size-6" aria-hidden="true" />
-              </span>
-              <span className="font-serif text-xl font-bold tracking-tight text-black">
-                CareNest
-              </span>
+            <a href="#top" className="flex items-center">
+              <Image 
+                src="/logo.jpg" 
+                alt="CareNest Logo" 
+                width={160} 
+                height={60} 
+                className="h-12 w-auto object-contain"
+              />
             </a>
             <p className="mt-4 max-w-sm text-pretty text-base font-medium leading-relaxed text-slate-700">
               Bringing the family clinic to your living room.
