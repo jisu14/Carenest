@@ -6,13 +6,12 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
-            <a href="#top" className="flex items-center">
+            <a href="#top" className="relative flex h-[140px] w-[220px] items-center justify-center overflow-hidden transition-transform hover:opacity-80">
               <Image 
                 src="/logo.jpg" 
                 alt="CareNest Logo" 
-                width={160} 
-                height={60} 
-                className="h-12 w-auto object-contain"
+                fill
+                className="object-cover object-center mix-blend-multiply scale-[1.35]"
               />
             </a>
             <p className="mt-4 max-w-sm text-pretty text-base font-medium leading-relaxed text-slate-700">
