@@ -18,12 +18,13 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/80 backdrop-blur-md">
       <div className="mx-auto flex h-24 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <a href="#top" className="relative flex h-[140px] w-[220px] items-center justify-center overflow-hidden transition-transform hover:scale-105">
+        <a href="#top" className="flex h-16 items-center justify-center transition-transform hover:scale-105">
           <Image 
-            src="/logo.jpg" 
+            src="/logo.png" 
             alt="CareNest Logo" 
-            fill
-            className="object-cover object-center mix-blend-multiply scale-[1.35]"
+            width={240}
+            height={90}
+            className="h-full w-auto object-contain object-left"
             priority
           />
         </a>
